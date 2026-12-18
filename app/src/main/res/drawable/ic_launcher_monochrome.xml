@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- HDR lamp capsule bar -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M31,32 L77,32 A3.5,3.5 0 0,1 80.5,35.5 L80.5,35.5 A3.5,3.5 0 0,1 77,39 L31,39 A3.5,3.5 0 0,1 27.5,35.5 L27.5,35.5 A3.5,3.5 0 0,1 31,32 Z" />
+
+    <!-- Subtle light beam rays -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M37,42 L40,42 L38.5,45.5 L35.5,45.5 Z M52.5,42 L55.5,42 L55.5,45.5 L52.5,45.5 Z M68,42 L71,42 L72.5,45.5 L69.5,45.5 Z" />
+
+    <!-- Minimalist keyboard outline + keys -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M30,49 L78,49 A5,5 0 0,1 83,54 L83,71 A5,5 0 0,1 78,76 L30,76 A5,5 0 0,1 25,71 L25,54 A5,5 0 0,1 30,49 Z M30,52 A2,2 0 0,0 28,54 L28,71 A2,2 0 0,0 30,73 L78,73 A2,2 0 0,0 80,71 L80,54 A2,2 0 0,0 78,52 Z" />
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,55.5h6v4h-6z M42,55.5h6v4h-6z M52,55.5h6v4h-6z M62,55.5h6v4h-6z M72,55.5h4v4h-4z M32,63h6v4h-6z M42,63h24v4h-24z M70,63h6v4h-6z" />
+
+</vector>
