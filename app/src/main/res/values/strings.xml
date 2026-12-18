@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OLED Keyboard Lamp</string>
+    <string name="tile_label">Keyboard Lamp</string>
+    <string name="accessibility_service_label">OLED Keyboard Lamp</string>
+    <string name="accessibility_service_description">Detects when a physical keyboard is connected, an editable text field is focused, and the One UI physical keyboard toolbar is visible at the bottom of the screen to illuminate only that toolbar strip using HDR headroom.</string>
+</resources>
